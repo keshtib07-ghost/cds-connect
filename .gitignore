@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.sites-runtime/
+.wrangler/
+.openai/
+.env
+.env.*
+!.env.example

@@ -1,0 +1,20 @@
+{
+  "name": "cds-connect",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "predev": "npm run build",
+    "dev": "node --env-file-if-exists=.env scripts/dev.mjs",
+    "test": "npm run build && node --test tests/access.test.mjs"
+  },
+  "dependencies": {
+    "jose": "^6.1.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
